@@ -1,0 +1,76 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2027-10-31T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": 38.727881642324164,
+        "lng": -9.140900099907554
+      },
+      "id": "73930385"
+    },
+    {
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.7133789062500004
+      },
+      "id": "17806751"
+    },
+    {
+      "id": "b70e",
+      "cityName": "Neuillay-les-Bois",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-08-11T06:54:11.847Z",
+      "notes": "",
+      "position": {
+        "lat": "46.769979019446886",
+        "lng": "1.5162537852165416"
+      }
+    },
+    {
+      "id": "d0b2",
+      "cityName": "Molenlanden",
+      "country": "Netherlands (Kingdom of the)",
+      "emoji": "🇳🇱",
+      "date": "2025-08-11T06:54:22.419Z",
+      "notes": "",
+      "position": {
+        "lat": "51.876490970614775",
+        "lng": "4.768066406250001"
+      }
+    },
+    {
+      "id": "ca9f",
+      "cityName": "Westervoort",
+      "country": "Netherlands (Kingdom of the)",
+      "emoji": "🇳🇱",
+      "date": "2025-08-11T06:54:56.697Z",
+      "notes": "",
+      "position": {
+        "lat": "51.964577109947534",
+        "lng": "5.965576171875"
+      }
+    },
+    {
+      "id": "cb46",
+      "cityName": "Junnar",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-08-11T16:23:25.493Z",
+      "notes": "Village",
+      "position": {
+        "lat": "19.182138105418908",
+        "lng": "74.09523010253908"
+      }
+    }
+  ]
+}
